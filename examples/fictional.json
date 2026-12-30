@@ -1,0 +1,11 @@
+{
+  "schema": "invoice-v1",
+  "invoice_id": "DEMO-1",
+  "issued_on": "2027-01-04",
+  "currency": "INR",
+  "total_minor": 10002,
+  "lines": [
+    {"line_id": "L1", "quantity_milli": 1500, "unit_price_minor": 6667, "line_total_minor": 10000},
+    {"line_id": "L2", "quantity_milli": 500, "unit_price_minor": 5, "line_total_minor": 2}
+  ]
+}
